@@ -1,1 +1,50 @@
-[]
+[
+    {
+        "id_rutina": 1,
+        "nombre": "Rutina Fuerza Iniciación",
+        "objetivo": "Ganar masa muscular",
+        "nivel_dificultad": "Intermedio",
+        "duracion_minutos": 60,
+        "descripcion": "Rutina enfocada en tren superior y fuerza básica"
+    },
+    {
+        "id_rutina": 2,
+        "nombre": "Cardio Intensivo",
+        "objetivo": "Mejorar resistencia cardiovascular",
+        "nivel_dificultad": "Alto",
+        "duracion_minutos": 45,
+        "descripcion": "Sesión de cardio de alta intensidad"
+    },
+    {
+        "id_rutina": 3,
+        "nombre": "Rutina principiante",
+        "objetivo": "Adaptación física",
+        "nivel_dificultad": "Bajo",
+        "duracion_minutos": 30,
+        "descripcion": "Ejercicios básicos para nuevos usuarios"
+    },
+    {
+        "id_rutina": 4,
+        "nombre": "Entrenamiento funcional",
+        "objetivo": "Mejorar movilidad y equilibrio",
+        "nivel_dificultad": "Intermedio",
+        "duracion_minutos": 50,
+        "descripcion": "Circuito funcional con peso corporal"
+    },
+    {
+        "id_rutina": 5,
+        "nombre": "Rutina de pierna avanzada",
+        "objetivo": "Desarrollo muscular de piernas",
+        "nivel_dificultad": "Alto",
+        "duracion_minutos": 75,
+        "descripcion": "Entrenamiento avanzado enfocado en pierna"
+    },
+    {
+        "id_rutina": 6,
+        "nombre": "Yoga recuperación",
+        "objetivo": "Recuperación muscular",
+        "nivel_dificultad": "Bajo",
+        "duracion_minutos": 40,
+        "descripcion": "Sesión suave de estiramiento y respiración"
+    }
+]
